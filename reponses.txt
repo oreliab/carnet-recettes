@@ -1,0 +1,2 @@
+Mes réponses au TP
+Mission B : le commit prend la version du fichier au moment du git add, pas la derniere modification.
