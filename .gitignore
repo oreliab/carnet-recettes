@@ -1,0 +1,8 @@
+# personnel
+liste-courses.txt
+# temporaire
+*.tmp
+brouillons/
+# secrets
+.env
+
